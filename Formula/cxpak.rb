@@ -1,25 +1,25 @@
 class Cxpak < Formula
   desc "Token-budgeted codebase context for LLMs"
   homepage "https://github.com/Barnett-Studios/cxpak"
-  version "3.8.0"
+  version "3.8.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.0/cxpak-aarch64-apple-darwin.tar.gz"
-      sha256 "f89d4c151b4e38c41eabfe544ff696303413ee29a1ac88a7a835fdbe32d48b1d"
+      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.1/cxpak-aarch64-apple-darwin.tar.gz"
+      sha256 "c634b1f36dd8b784eb1dee3486dbb2aab6681c294f0e48018861fc8bb3b03b15"
     else
-      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.0/cxpak-x86_64-apple-darwin.tar.gz"
-      sha256 "1dc933e2efe368d6e757b4f1712d86c49f6c6bcf141b0d21bbf5ebd8b908b149"
+      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.1/cxpak-x86_64-apple-darwin.tar.gz"
+      sha256 "0e892082212a3f66deadd4e19fd58fbed2c499656bdd2c30e9149eed1ec8a1b1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.0/cxpak-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8b752db3167e23e13f8ff9a1930eb013cca879ef884b836895da029c160cbaf0"
+      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.1/cxpak-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2683c623b4c85f181c518dfd8eefd70719245a8adf095c4be785207153d5f35b"
     else
-      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.0/cxpak-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e5ce1fdf016abb792e354bb4e87ada0f790882c692b950043ae3d2b6a4726869"
+      url "https://github.com/Barnett-Studios/cxpak/releases/download/v3.8.1/cxpak-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f4549cbedfc7362f1bb1ff62fa8565b51cc25b26138755c323304f6673644fdc"
     end
   end
 
