@@ -1,25 +1,25 @@
 class Commitward < Formula
   desc "Deterministic, fail-open HITL gate for high-stakes agentic commits"
   homepage "https://github.com/Barnett-Studios/commitward"
-  version "0.3.4"
+  version "0.3.5"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.4/commitward-aarch64-apple-darwin.tar.gz"
-      sha256 "fbb16bb45f3d795d9d5c5985c1f649a9ecaf2f96a85bae682c3b85d6c94c59d8"
+      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.5/commitward-aarch64-apple-darwin.tar.gz"
+      sha256 "75e5e3b4157aacf87068f10173b95197e7e2781358bbc9effc07f5c2a1c85a9b"
     else
-      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.4/commitward-x86_64-apple-darwin.tar.gz"
-      sha256 "2267cb169ad019ca58ddfd67f64858f24c72b0960c7c7865fd484296e18f38e4"
+      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.5/commitward-x86_64-apple-darwin.tar.gz"
+      sha256 "88742afd45b87b14200075403874877a1975150706cd55e3ec930f6376ae7793"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.4/commitward-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7265c49d0dd773a3e41fbe482a3203ceb468bf8592484074bec0eafc40cdbe3d"
+      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.5/commitward-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8803eb6606172be06c8870a45a30ae77f026345760a9d42cb0ac84fb3c886223"
     else
-      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.4/commitward-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "30efa0410e7b8f7d7cee3c69e4ecaa0a65d7f808cb0790700e9ba5ecb37c0d39"
+      url "https://github.com/Barnett-Studios/commitward/releases/download/v0.3.5/commitward-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0ee3b2d54fb54bae710255243299643c5f3df3e5d94f9c40cf44588dc8cf9834"
     end
   end
 
