@@ -1,25 +1,25 @@
 class Cascadr < Formula
   desc "Cost-ordered fail-open LLM provider cascade"
   homepage "https://github.com/Barnett-Studios/cascadr"
-  version "0.3.2"
+  version "0.3.3"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.2/cascadr-aarch64-apple-darwin.tar.gz"
-      sha256 "8ce777818b7e640fc611eb427b8f0dcd023a6d10df75b15be4ce14754b4d6a63"
+      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.3/cascadr-aarch64-apple-darwin.tar.gz"
+      sha256 "43e2afb46ed72a3921595ec3f418cb4c93b33d976c8a79def2aee39340bcc4d5"
     else
-      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.2/cascadr-x86_64-apple-darwin.tar.gz"
-      sha256 "3a5ef80bc7c4a97381da60381ed5866584bf24abfc78ab52f158c8f650f6ce9f"
+      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.3/cascadr-x86_64-apple-darwin.tar.gz"
+      sha256 "f33dccacbd26e71ea284a90c4fc4ca44a1268d74336e0abc7b069ebc496b2ae8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.2/cascadr-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "30a3c4b89b299a01cf0a8c9811c89db469630126a10d0a9364cc57701f6012ab"
+      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.3/cascadr-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "529a436093d84ec7d36088d7d188bf4028e7b6eac5776877cfa4a9845ecffea7"
     else
-      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.2/cascadr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "891920a5dd216040acd633073a409695864890f5f92fbc011f7e1a2ecf7f9da3"
+      url "https://github.com/Barnett-Studios/cascadr/releases/download/v0.3.3/cascadr-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a8abe820e09f93fd57ab327aa33296fa4da01209369d355203e6f5706b43e61a"
     end
   end
 
